@@ -1,0 +1,5 @@
+{
+  "name": "NFe Item Categorizer",
+  "description": "Processador de XML de NFe com categorização automática por IA e exportação para Excel.",
+  "requestFramePermissions": []
+}
